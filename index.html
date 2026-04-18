@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Brief | HonoSuit (EU)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><span class="clickable" data-target="honosuit-link">HONO<span>SUIT</span></span></div>
+        <ul class="nav-links">
+            <li><a href="#vision" class="active" data-key="nav-vision">Vision</a></li>
+            <li><a href="#securite" data-key="nav-tech">Sécurité & Tech</a></li>
+            <li><a href="#finance" data-key="nav-finance">Coûts & Business</a></li>
+            <li><a href="#test" data-key="nav-test">Phase Test</a></li>
+        </ul>
+        <div class="lang-selector">
+            <span onclick="changeLanguage('fr')">FR</span> | 
+            <span onclick="changeLanguage('en')">EN</span> | 
+            <span onclick="changeLanguage('es')">ES</span>
+        </div>
+        <div class="badge-eu">HonoSuit EU-Grade</div>
+    </nav>
+
+    <header class="hero">
+        <h1 data-key="hero-title">HonoSuit : L'Infrastructure Numérique Souveraine</h1>
+        <p class="subtitle" data-key="hero-sub">La suite IA "<span class="clickable" data-target="zero-trust">Zero-Trust</span>" dédiée exclusivement aux professions soumises au secret professionnel.</p>
+    </header>
+
+    <main class="container">
+        
+        <section id="vision" class="tab-content active">
+            <div class="grid">
+                <div class="card">
+                    <h2 data-key="v-title">🔐 1. Vision Produit</h2>
+                    <p data-key="v-p1">Nous transformons les cabinets traditionnels en infrastructures numériques autonomes et conformes. Notre solution SaaS combine l'intelligence artificielle avancée avec les exigences strictes de confidentialité.</p>
+                    <ul class="feature-list">
+                        <li><strong data-key="v-list-1">Assistant IA Sécurisé :</strong> <span data-key="v-list-1-desc">Analyse de dossiers et communication fluide.</span></li>
+                        <li><strong data-key="v-list-2">Générateur Web Pro :</strong> <span data-key="v-list-2-desc">Création automatique de sites vitrines.</span></li>
+                        <li><strong data-key="v-list-3">Moteur <span class="clickable" data-target="seo-info">SEO</span> Automatisé :</strong> <span data-key="v-list-3-desc">Acquisition client sans effort technique.</span></li>
+                    </ul>
+                </div>
+                <div class="card highlight">
+                    <h3 data-key="v-targets">Cibles Stratégiques</h3>
+                    <ul>
+                        <li data-key="v-t1">Psychologues & Professionnels de santé</li>
+                        <li data-key="v-t2">Avocats & Juristes</li>
+                        <li data-key="v-t3">Structures soumises au secret professionnel</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="securite" class="tab-content">
+            <h2 data-key="s-title">🧠 Architecture & Conformité (<span class="clickable" data-target="zero-knowledge">Zero-Knowledge</span>)</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-key="s-sub1">Sécurité des Données</h3>
+                    <p data-key="s-p1">Le système est conçu pour garantir une confidentialité totale, même vis-à-vis de l’opérateur.</p>
+                    <ul>
+                        <li data-key="s-l1">Chiffrement côté client (End-to-End)</li>
+                        <li data-key="s-l2">Traitement IA en mémoire vive (RAM) uniquement</li>
+                        <li data-key="s-l3">Hébergement sur <strong class="clickable" data-target="cloud-souverain">Cloud Souverain Européen</strong></li>
+                        <li><span data-key="s-l4">Modèles de pointe :</span> <span class="clickable" data-target="vllm-mistral">vLLM & Mistral AI</span></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 data-key="s-sub2">Cadre RGPD</h3>
+                    <p data-key="s-p2">Auditabilité complète et respect strict des principes de l'UE :</p>
+                    <ul>
+                        <li data-key="s-r1">Privacy by design / Minimisation</li>
+                        <li data-key="s-r2">Portabilité totale et droit à l'effacement</li>
+                        <li data-key="s-r3">Infrastructure 100% Européenne</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="finance" class="tab-content">
+            <h2 data-key="f-title">📈 Scale & Structure Financière</h2>
+            <table class="cost-table">
+                <thead>
+                    <tr>
+                        <th data-key="t-h1">Phase</th>
+                        <th data-key="t-h2">Utilisateurs</th>
+                        <th data-key="t-h3">Infrastructure (GPU + Cloud)</th>
+                        <th data-key="t-h4">Total Mensuel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong data-key="t-p1">Initiale</strong></td>
+                        <td>0 – 100</td>
+                        <td><span class="clickable" data-target="gpu-node-1">1 GPU Node + Backend</span></td>
+                        <td>650€ – 1 350€</td>
+                    </tr>
+                    <tr>
+                        <td><strong data-key="t-p2">Croissance</strong></td>
+                        <td>100 – 1000</td>
+                        <td><span class="clickable" data-target="gpu-distrib">3-6 GPU Nodes + Distribué</span></td>
+                        <td>2 800€ – 10 500€</td>
+                    </tr>
+                    <tr>
+                        <td><strong data-key="t-p3">Scale</strong></td>
+                        <td>1000+</td>
+                        <td><span class="clickable" data-target="ha-cluster">Cluster Haute Disponibilité</span></td>
+                        <td>12 000€ – 45 000€</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="test" class="tab-content">
+            <div class="test-phase">
+                <h2 data-key="test-title">🧪 Phase Beta : 3 Mois de Validation</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3 data-key="test-sub1">Objectifs Techniques</h3>
+                        <p data-key="test-p1">Valider la charge réelle du système, les performances IA et la robustesse du protocole Zero-Knowledge.</p>
+                    </div>
+                    <div class="card">
+                        <h3 data-key="test-sub2">Structure Pilote</h3>
+                        <p data-key="test-p2">3 cabinets de psychologie partenaires bénéficiant d'un accès complet gratuit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 <span class="clickable" data-target="honosuit-link">HONO<span>SUIT</span></span> Ecosystem — <span data-key="footer-text">Dossier Investisseurs Confidentiel</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
